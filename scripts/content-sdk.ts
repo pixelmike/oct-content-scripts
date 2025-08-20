@@ -1,7 +1,7 @@
 import {config as configEnv} from 'dotenv'
 configEnv({path: '../.env'})
-// Clone from: https://github.com/agility/agility-cms-management-sdk-typescript.git
-import * as mgmtApi from '../../agility-cms-management-sdk-typescript/src/index' //"@agility/management-sdk"
+import * as mgmtApi from '@agility/management-sdk'
+// Reference: https://github.com/agility/agility-cms-management-sdk-typescript.git
 
 const CMS_API_TOKEN = process.env.CMS_API_TOKEN || ''
 const AGILITY_GUID = process.env.AGILITY_GUID || ''
